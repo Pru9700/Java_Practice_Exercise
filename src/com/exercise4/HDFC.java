@@ -21,7 +21,7 @@ public class HDFC implements Bank {
 	}
 
 	@Override
-	public void Checkbalance() {
+	public void checkbalance() {
 		System.out.println("Current balance"+HDFCbalance);
 	}
 
